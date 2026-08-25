@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ContextSnip Privacy Policy</title>
+    <style>
+      body {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px 96px;
+        font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #1a1a1f;
+      }
+      h1 { font-size: 28px; margin-bottom: 4px; }
+      h2 { font-size: 19px; margin-top: 40px; }
+      .effective-date { color: #6b7280; margin-top: 0; }
+      a { color: #4f46e5; }
+      code { background: #f6f6f8; padding: 1px 6px; border-radius: 4px; font-size: 0.9em; }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy for ContextSnip</h1>
+    <p class="effective-date">Effective date: August 17, 2026</p>
+
+    <p>
+      ContextSnip ("the extension," "we," "our") is a Chrome extension that lets you capture a
+      region of your screen and analyze it using Google's Gemini API, with your own API key. This
+      policy explains what data the extension handles.
+    </p>
+
+    <h2>What we do NOT do</h2>
+    <p>
+      ContextSnip has no servers of our own. We do not operate any backend, we do not collect
+      analytics or telemetry, and we cannot see your captures, your API key, or your usage — there
+      is no channel for that data to reach us.
+    </p>
+
+    <h2>What data is processed, and where it goes</h2>
+    <p>
+      <strong>Captured images and extracted text:</strong> when you snip a region of your screen,
+      that image is sent directly from your browser to Google's Gemini API
+      (<code>generativelanguage.googleapis.com</code>), using the API key you provide, so Gemini
+      can analyze it and answer your follow-up questions. This is governed by
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's own privacy policy</a>
+      and the terms of the Gemini API. We never see or store a copy of this data ourselves.
+    </p>
+    <p>
+      <strong>Gemini API key:</strong> stored only in your browser's local extension storage
+      (<code>chrome.storage.local</code>). It is sent only to Google's Gemini API, in request
+      headers, for the sole purpose of authenticating your requests. It is never sent anywhere
+      else, never logged, and never visible to us.
+    </p>
+    <p>
+      <strong>License key:</strong> if you purchase ContextSnip, your license key is stored
+      locally the same way and is sent only to Lemon Squeezy's license-validation API
+      (<code>api.lemonsqueezy.com</code>) to confirm it's active. See
+      <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener">Lemon Squeezy's privacy policy</a>.
+    </p>
+    <p>
+      <strong>Capture history:</strong> your past captures (images, extracted text, chat) are
+      stored only locally on your device, in your browser's IndexedDB storage. They never leave
+      your device except for the Gemini API calls described above.
+    </p>
+
+    <h2>Your controls</h2>
+    <p>
+      You can delete individual captures from the History tab at any time, or clear everything by
+      removing the extension — this deletes all locally stored data immediately, since nothing
+      exists anywhere else.
+    </p>
+
+    <h2>Children's privacy</h2>
+    <p>
+      ContextSnip is not directed at children under 13, and we do not knowingly collect data from
+      children.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be posted at this same URL with a new
+      effective date.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:gonciulea.ionut@yahoo.com">gonciulea.ionut@yahoo.com</a></p>
+  </body>
+</html>
